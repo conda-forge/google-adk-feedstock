@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: google-adk
-  version: "2.16.1"
+  version: "2.17.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/google_adk-${{ version }}.tar.gz
-  sha256: 747f999d3be9bdf25d1b4d744597426caf3a7defc29e4fe7e1a3f690f3a07c7f
+  sha256: 53bfe17a1ccba2ed7e847538c8fe3d9fae29ab0c7f5b5ae8aa11c0907a2c9693
 
 build:
   number: 0
